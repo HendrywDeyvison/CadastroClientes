@@ -1,4 +1,4 @@
-﻿namespace CadastroClientes
+﻿namespace CadastroClientes.UI
 {
     partial class FrmCadCliente
     {
@@ -40,7 +40,7 @@
             this.label11 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
-            this.label14 = new System.Windows.Forms.Label();
+            this.lbTelefone = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
             this.label16 = new System.Windows.Forms.Label();
             this.label17 = new System.Windows.Forms.Label();
@@ -68,16 +68,16 @@
             this.label3 = new System.Windows.Forms.Label();
             this.CmbBoxUFCadCliente = new System.Windows.Forms.ComboBox();
             this.CmbBoxEstadoCivilCadCliente = new System.Windows.Forms.ComboBox();
-            this.pictureBoxImageCliente = new System.Windows.Forms.PictureBox();
-            this.BtnAdicionarImagemCadCliente = new System.Windows.Forms.Button();
+            this.ImageCadCliente = new System.Windows.Forms.PictureBox();
+            this.BtnAddmagemCadCliente = new System.Windows.Forms.Button();
             this.BtnRemoverImagemCadCliente = new System.Windows.Forms.Button();
             this.BtnFecharCadCliente = new System.Windows.Forms.Button();
             this.BtnNovoCadCliente = new System.Windows.Forms.Button();
             this.BtnSalvarCadCliente = new System.Windows.Forms.Button();
-            this.DtTimePckDataNascimentoCadCliente = new System.Windows.Forms.DateTimePicker();
+            this.DtTimePckDataNascFundCadCliente = new System.Windows.Forms.DateTimePicker();
             this.PnlRadioGeneroCadCliente.SuspendLayout();
             this.PnlRadioCPFCNPJCadCliente.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxImageCliente)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.ImageCadCliente)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -149,7 +149,6 @@
             this.label9.Size = new System.Drawing.Size(48, 26);
             this.label9.TabIndex = 0;
             this.label9.Text = "CEP";
-            this.label9.Click += new System.EventHandler(this.label9_Click);
             // 
             // label10
             // 
@@ -170,7 +169,6 @@
             this.label11.Size = new System.Drawing.Size(36, 26);
             this.label11.TabIndex = 0;
             this.label11.Text = "Nº";
-            this.label11.Click += new System.EventHandler(this.label11_Click);
             // 
             // label12
             // 
@@ -192,15 +190,15 @@
             this.label13.TabIndex = 0;
             this.label13.Text = "Cidade";
             // 
-            // label14
+            // lbTelefone
             // 
-            this.label14.AutoSize = true;
-            this.label14.BackColor = System.Drawing.Color.Transparent;
-            this.label14.Location = new System.Drawing.Point(333, 353);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(96, 26);
-            this.label14.TabIndex = 0;
-            this.label14.Text = "Celular";
+            this.lbTelefone.AutoSize = true;
+            this.lbTelefone.BackColor = System.Drawing.Color.Transparent;
+            this.lbTelefone.Location = new System.Drawing.Point(333, 353);
+            this.lbTelefone.Name = "lbTelefone";
+            this.lbTelefone.Size = new System.Drawing.Size(108, 26);
+            this.lbTelefone.TabIndex = 0;
+            this.lbTelefone.Text = "Telefone";
             // 
             // label15
             // 
@@ -211,7 +209,6 @@
             this.label15.Size = new System.Drawing.Size(84, 26);
             this.label15.TabIndex = 0;
             this.label15.Text = "E-mail";
-            this.label15.Click += new System.EventHandler(this.label15_Click);
             // 
             // label16
             // 
@@ -222,7 +219,6 @@
             this.label16.Size = new System.Drawing.Size(144, 26);
             this.label16.TabIndex = 0;
             this.label16.Text = "Observações";
-            this.label16.Click += new System.EventHandler(this.label16_Click);
             // 
             // label17
             // 
@@ -233,7 +229,6 @@
             this.label17.Size = new System.Drawing.Size(228, 26);
             this.label17.TabIndex = 0;
             this.label17.Text = "Situação Cadastral";
-            this.label17.Click += new System.EventHandler(this.label17_Click);
             // 
             // TxtBoxCodigoCadCliente
             // 
@@ -244,7 +239,6 @@
             this.TxtBoxCodigoCadCliente.Size = new System.Drawing.Size(188, 33);
             this.TxtBoxCodigoCadCliente.TabIndex = 17;
             this.TxtBoxCodigoCadCliente.TabStop = false;
-            this.TxtBoxCodigoCadCliente.Text = "***";
             // 
             // TxtBoxNomeCadCliente
             // 
@@ -253,7 +247,7 @@
             this.TxtBoxNomeCadCliente.Name = "TxtBoxNomeCadCliente";
             this.TxtBoxNomeCadCliente.Size = new System.Drawing.Size(396, 33);
             this.TxtBoxNomeCadCliente.TabIndex = 0;
-            this.TxtBoxNomeCadCliente.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
+            this.TxtBoxNomeCadCliente.TextChanged += new System.EventHandler(this.TxtBoxNomeCadCliente_TextChanged);
             // 
             // TxtBoxEnderecoCadCliente
             // 
@@ -262,6 +256,7 @@
             this.TxtBoxEnderecoCadCliente.Name = "TxtBoxEnderecoCadCliente";
             this.TxtBoxEnderecoCadCliente.Size = new System.Drawing.Size(499, 33);
             this.TxtBoxEnderecoCadCliente.TabIndex = 8;
+            this.TxtBoxEnderecoCadCliente.TextChanged += new System.EventHandler(this.TxtBoxEnderecoCadCliente_TextChanged);
             // 
             // TxtBoxNumeroCadCliente
             // 
@@ -270,6 +265,7 @@
             this.TxtBoxNumeroCadCliente.Name = "TxtBoxNumeroCadCliente";
             this.TxtBoxNumeroCadCliente.Size = new System.Drawing.Size(80, 33);
             this.TxtBoxNumeroCadCliente.TabIndex = 9;
+            this.TxtBoxNumeroCadCliente.TextChanged += new System.EventHandler(this.TxtBoxNumeroCadCliente_TextChanged);
             // 
             // TxtBoxBairroCadCliente
             // 
@@ -278,7 +274,7 @@
             this.TxtBoxBairroCadCliente.Name = "TxtBoxBairroCadCliente";
             this.TxtBoxBairroCadCliente.Size = new System.Drawing.Size(400, 33);
             this.TxtBoxBairroCadCliente.TabIndex = 10;
-            this.TxtBoxBairroCadCliente.TextChanged += new System.EventHandler(this.textBox11_TextChanged);
+            this.TxtBoxBairroCadCliente.TextChanged += new System.EventHandler(this.TxtBoxBairroCadCliente_TextChanged);
             // 
             // TxtBoxCidadeCadCliente
             // 
@@ -287,7 +283,7 @@
             this.TxtBoxCidadeCadCliente.Name = "TxtBoxCidadeCadCliente";
             this.TxtBoxCidadeCadCliente.Size = new System.Drawing.Size(331, 33);
             this.TxtBoxCidadeCadCliente.TabIndex = 11;
-            this.TxtBoxCidadeCadCliente.TextChanged += new System.EventHandler(this.textBox12_TextChanged);
+            this.TxtBoxCidadeCadCliente.TextChanged += new System.EventHandler(this.TxtBoxCidadeCadCliente_TextChanged);
             // 
             // TxtBoxEmail1CadCliente
             // 
@@ -296,6 +292,7 @@
             this.TxtBoxEmail1CadCliente.Name = "TxtBoxEmail1CadCliente";
             this.TxtBoxEmail1CadCliente.Size = new System.Drawing.Size(209, 33);
             this.TxtBoxEmail1CadCliente.TabIndex = 14;
+            this.TxtBoxEmail1CadCliente.TextChanged += new System.EventHandler(this.TxtBoxEmail1CadCliente_TextChanged);
             // 
             // TxtBoxObservacoesCadCliente
             // 
@@ -305,6 +302,7 @@
             this.TxtBoxObservacoesCadCliente.Name = "TxtBoxObservacoesCadCliente";
             this.TxtBoxObservacoesCadCliente.Size = new System.Drawing.Size(754, 85);
             this.TxtBoxObservacoesCadCliente.TabIndex = 15;
+            this.TxtBoxObservacoesCadCliente.TextChanged += new System.EventHandler(this.TxtBoxObservacoesCadCliente_TextChanged);
             // 
             // textBox16
             // 
@@ -326,6 +324,7 @@
             this.RdBtnGeneroMasculinoCadCliente.TabStop = true;
             this.RdBtnGeneroMasculinoCadCliente.Text = "Masculino";
             this.RdBtnGeneroMasculinoCadCliente.UseVisualStyleBackColor = false;
+            this.RdBtnGeneroMasculinoCadCliente.CheckedChanged += new System.EventHandler(this.RdBtnGeneroMasculinoCadCliente_CheckedChanged);
             // 
             // RdBtnGeneroFemininoCadCliente
             // 
@@ -335,10 +334,10 @@
             this.RdBtnGeneroFemininoCadCliente.Location = new System.Drawing.Point(149, 1);
             this.RdBtnGeneroFemininoCadCliente.Name = "RdBtnGeneroFemininoCadCliente";
             this.RdBtnGeneroFemininoCadCliente.Size = new System.Drawing.Size(133, 30);
-            this.RdBtnGeneroFemininoCadCliente.TabIndex = 2;
+            this.RdBtnGeneroFemininoCadCliente.TabIndex = 1;
             this.RdBtnGeneroFemininoCadCliente.Text = "Feminino";
             this.RdBtnGeneroFemininoCadCliente.UseVisualStyleBackColor = false;
-            this.RdBtnGeneroFemininoCadCliente.CheckedChanged += new System.EventHandler(this.radioButton2_CheckedChanged);
+            this.RdBtnGeneroFemininoCadCliente.CheckedChanged += new System.EventHandler(this.RdBtnGeneroFemininoCadCliente_CheckedChanged);
             // 
             // RdBtnGeneroOutrosCadCliente
             // 
@@ -351,7 +350,7 @@
             this.RdBtnGeneroOutrosCadCliente.TabIndex = 3;
             this.RdBtnGeneroOutrosCadCliente.Text = "Outros";
             this.RdBtnGeneroOutrosCadCliente.UseVisualStyleBackColor = false;
-            this.RdBtnGeneroOutrosCadCliente.CheckedChanged += new System.EventHandler(this.radioButton3_CheckedChanged);
+            this.RdBtnGeneroOutrosCadCliente.CheckedChanged += new System.EventHandler(this.RdBtnGeneroOutrosCadCliente_CheckedChanged);
             // 
             // chkBoxSituacaoCadastralCadCliente
             // 
@@ -377,6 +376,7 @@
             this.TxtBoxRGCadCliente.Size = new System.Drawing.Size(184, 33);
             this.TxtBoxRGCadCliente.TabIndex = 4;
             this.TxtBoxRGCadCliente.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
+            this.TxtBoxRGCadCliente.TextChanged += new System.EventHandler(this.TxtBoxRGCadCliente_TextChanged);
             // 
             // TxtBoxCEPCadCliente
             // 
@@ -388,6 +388,8 @@
             this.TxtBoxCEPCadCliente.Size = new System.Drawing.Size(132, 33);
             this.TxtBoxCEPCadCliente.TabIndex = 7;
             this.TxtBoxCEPCadCliente.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
+            this.TxtBoxCEPCadCliente.TextChanged += new System.EventHandler(this.TxtBoxCEPCadCliente_TextChanged);
+            this.TxtBoxCEPCadCliente.Validating += new System.ComponentModel.CancelEventHandler(this.TxtBoxCEPCadCliente_Validating);
             // 
             // TxtBoxCPFCNPJCadCliente
             // 
@@ -396,20 +398,26 @@
             this.TxtBoxCPFCNPJCadCliente.Location = new System.Drawing.Point(164, 106);
             this.TxtBoxCPFCNPJCadCliente.Mask = "000,000,000-00";
             this.TxtBoxCPFCNPJCadCliente.Name = "TxtBoxCPFCNPJCadCliente";
+            this.TxtBoxCPFCNPJCadCliente.ResetOnSpace = false;
             this.TxtBoxCPFCNPJCadCliente.Size = new System.Drawing.Size(187, 33);
             this.TxtBoxCPFCNPJCadCliente.TabIndex = 2;
             this.TxtBoxCPFCNPJCadCliente.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
+            this.TxtBoxCPFCNPJCadCliente.TextChanged += new System.EventHandler(this.TxtBoxCPFCNPJCadCliente_TextChanged);
+            this.TxtBoxCPFCNPJCadCliente.Validating += new System.ComponentModel.CancelEventHandler(this.TxtBoxCPFCNPJCadCliente_Validating);
             // 
             // TxtBoxTelefone1CadCliente
             // 
             this.TxtBoxTelefone1CadCliente.ForeColor = System.Drawing.Color.SteelBlue;
             this.TxtBoxTelefone1CadCliente.HidePromptOnLeave = true;
             this.TxtBoxTelefone1CadCliente.Location = new System.Drawing.Point(338, 382);
-            this.TxtBoxTelefone1CadCliente.Mask = "(00) 0 0000-0000";
+            this.TxtBoxTelefone1CadCliente.Mask = "(00) 0000-00000";
             this.TxtBoxTelefone1CadCliente.Name = "TxtBoxTelefone1CadCliente";
+            this.TxtBoxTelefone1CadCliente.ResetOnSpace = false;
             this.TxtBoxTelefone1CadCliente.Size = new System.Drawing.Size(200, 33);
             this.TxtBoxTelefone1CadCliente.TabIndex = 13;
             this.TxtBoxTelefone1CadCliente.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
+            this.TxtBoxTelefone1CadCliente.TextChanged += new System.EventHandler(this.TxtBoxTelefone1CadCliente_TextChanged);
+            this.TxtBoxTelefone1CadCliente.KeyUp += new System.Windows.Forms.KeyEventHandler(this.TxtBoxTelefone1CadCliente_KeyUp);
             // 
             // RdBtnCPFCadCliente
             // 
@@ -510,7 +518,7 @@
             this.CmbBoxUFCadCliente.Name = "CmbBoxUFCadCliente";
             this.CmbBoxUFCadCliente.Size = new System.Drawing.Size(300, 34);
             this.CmbBoxUFCadCliente.TabIndex = 12;
-            this.CmbBoxUFCadCliente.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
+            this.CmbBoxUFCadCliente.Validating += new System.ComponentModel.CancelEventHandler(this.CmbBoxUFCadCliente_Validating);
             // 
             // CmbBoxEstadoCivilCadCliente
             // 
@@ -532,37 +540,38 @@
             this.CmbBoxEstadoCivilCadCliente.Name = "CmbBoxEstadoCivilCadCliente";
             this.CmbBoxEstadoCivilCadCliente.Size = new System.Drawing.Size(189, 34);
             this.CmbBoxEstadoCivilCadCliente.TabIndex = 5;
-            this.CmbBoxEstadoCivilCadCliente.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
+            this.CmbBoxEstadoCivilCadCliente.Validating += new System.ComponentModel.CancelEventHandler(this.CmbBoxEstadoCivilCadCliente_Validating);
             // 
-            // pictureBoxImageCliente
+            // ImageCadCliente
             // 
-            this.pictureBoxImageCliente.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBoxImageCliente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pictureBoxImageCliente.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxImageCliente.Image")));
-            this.pictureBoxImageCliente.Location = new System.Drawing.Point(15, 12);
-            this.pictureBoxImageCliente.Name = "pictureBoxImageCliente";
-            this.pictureBoxImageCliente.Size = new System.Drawing.Size(143, 161);
-            this.pictureBoxImageCliente.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxImageCliente.TabIndex = 1000;
-            this.pictureBoxImageCliente.TabStop = false;
+            this.ImageCadCliente.BackColor = System.Drawing.Color.Transparent;
+            this.ImageCadCliente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.ImageCadCliente.Image = global::CadastroClientes.Properties.Resources.avatar;
+            this.ImageCadCliente.Location = new System.Drawing.Point(15, 12);
+            this.ImageCadCliente.Name = "ImageCadCliente";
+            this.ImageCadCliente.Size = new System.Drawing.Size(143, 161);
+            this.ImageCadCliente.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.ImageCadCliente.TabIndex = 1000;
+            this.ImageCadCliente.TabStop = false;
             // 
-            // BtnAdicionarImagemCadCliente
+            // BtnAddmagemCadCliente
             // 
-            this.BtnAdicionarImagemCadCliente.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.BtnAdicionarImagemCadCliente.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.BtnAdicionarImagemCadCliente.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BtnAdicionarImagemCadCliente.Font = new System.Drawing.Font("Consolas", 9F);
-            this.BtnAdicionarImagemCadCliente.ForeColor = System.Drawing.Color.White;
-            this.BtnAdicionarImagemCadCliente.Image = ((System.Drawing.Image)(resources.GetObject("BtnAdicionarImagemCadCliente.Image")));
-            this.BtnAdicionarImagemCadCliente.Location = new System.Drawing.Point(15, 177);
-            this.BtnAdicionarImagemCadCliente.Name = "BtnAdicionarImagemCadCliente";
-            this.BtnAdicionarImagemCadCliente.Size = new System.Drawing.Size(101, 32);
-            this.BtnAdicionarImagemCadCliente.TabIndex = 1001;
-            this.BtnAdicionarImagemCadCliente.TabStop = false;
-            this.BtnAdicionarImagemCadCliente.Text = "Imagem";
-            this.BtnAdicionarImagemCadCliente.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnAdicionarImagemCadCliente.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.BtnAdicionarImagemCadCliente.UseVisualStyleBackColor = false;
+            this.BtnAddmagemCadCliente.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+            this.BtnAddmagemCadCliente.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.BtnAddmagemCadCliente.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.BtnAddmagemCadCliente.Font = new System.Drawing.Font("Consolas", 9F);
+            this.BtnAddmagemCadCliente.ForeColor = System.Drawing.Color.White;
+            this.BtnAddmagemCadCliente.Image = ((System.Drawing.Image)(resources.GetObject("BtnAddmagemCadCliente.Image")));
+            this.BtnAddmagemCadCliente.Location = new System.Drawing.Point(15, 177);
+            this.BtnAddmagemCadCliente.Name = "BtnAddmagemCadCliente";
+            this.BtnAddmagemCadCliente.Size = new System.Drawing.Size(101, 32);
+            this.BtnAddmagemCadCliente.TabIndex = 1001;
+            this.BtnAddmagemCadCliente.TabStop = false;
+            this.BtnAddmagemCadCliente.Text = "Imagem";
+            this.BtnAddmagemCadCliente.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.BtnAddmagemCadCliente.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.BtnAddmagemCadCliente.UseVisualStyleBackColor = false;
+            this.BtnAddmagemCadCliente.Click += new System.EventHandler(this.BtnAddmagemCadCliente_Click);
             // 
             // BtnRemoverImagemCadCliente
             // 
@@ -580,6 +589,7 @@
             this.BtnRemoverImagemCadCliente.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.BtnRemoverImagemCadCliente.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.BtnRemoverImagemCadCliente.UseVisualStyleBackColor = false;
+            this.BtnRemoverImagemCadCliente.Click += new System.EventHandler(this.BtnRemoverImagemCadCliente_Click);
             // 
             // BtnFecharCadCliente
             // 
@@ -637,13 +647,15 @@
             this.BtnSalvarCadCliente.UseVisualStyleBackColor = false;
             this.BtnSalvarCadCliente.Click += new System.EventHandler(this.BtnSalvarCadCliente_Click);
             // 
-            // DtTimePckDataNascimentoCadCliente
+            // DtTimePckDataNascFundCadCliente
             // 
-            this.DtTimePckDataNascimentoCadCliente.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.DtTimePckDataNascimentoCadCliente.Location = new System.Drawing.Point(581, 177);
-            this.DtTimePckDataNascimentoCadCliente.Name = "DtTimePckDataNascimentoCadCliente";
-            this.DtTimePckDataNascimentoCadCliente.Size = new System.Drawing.Size(185, 33);
-            this.DtTimePckDataNascimentoCadCliente.TabIndex = 6;
+            this.DtTimePckDataNascFundCadCliente.CustomFormat = "";
+            this.DtTimePckDataNascFundCadCliente.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.DtTimePckDataNascFundCadCliente.Location = new System.Drawing.Point(581, 177);
+            this.DtTimePckDataNascFundCadCliente.MinDate = new System.DateTime(1900, 1, 1, 0, 0, 0, 0);
+            this.DtTimePckDataNascFundCadCliente.Name = "DtTimePckDataNascFundCadCliente";
+            this.DtTimePckDataNascFundCadCliente.Size = new System.Drawing.Size(185, 33);
+            this.DtTimePckDataNascFundCadCliente.TabIndex = 6;
             // 
             // FrmCadCliente
             // 
@@ -653,13 +665,13 @@
             this.BackgroundImage = global::CadastroClientes.Properties.Resources.Gradient;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(778, 644);
-            this.Controls.Add(this.DtTimePckDataNascimentoCadCliente);
+            this.Controls.Add(this.DtTimePckDataNascFundCadCliente);
             this.Controls.Add(this.BtnRemoverImagemCadCliente);
             this.Controls.Add(this.BtnSalvarCadCliente);
             this.Controls.Add(this.BtnNovoCadCliente);
             this.Controls.Add(this.BtnFecharCadCliente);
-            this.Controls.Add(this.BtnAdicionarImagemCadCliente);
-            this.Controls.Add(this.pictureBoxImageCliente);
+            this.Controls.Add(this.BtnAddmagemCadCliente);
+            this.Controls.Add(this.ImageCadCliente);
             this.Controls.Add(this.CmbBoxEstadoCivilCadCliente);
             this.Controls.Add(this.CmbBoxUFCadCliente);
             this.Controls.Add(this.PnlRadioCPFCNPJCadCliente);
@@ -687,7 +699,7 @@
             this.Controls.Add(this.label15);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label9);
-            this.Controls.Add(this.label14);
+            this.Controls.Add(this.lbTelefone);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label13);
@@ -706,13 +718,13 @@
             this.Name = "FrmCadCliente";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Cadastro de Clientes";
-            this.Load += new System.EventHandler(this.Form1_Load);
+            this.Load += new System.EventHandler(this.FrmCadCliente_Load);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.FrmCadCliente_KeyDown);
             this.PnlRadioGeneroCadCliente.ResumeLayout(false);
             this.PnlRadioGeneroCadCliente.PerformLayout();
             this.PnlRadioCPFCNPJCadCliente.ResumeLayout(false);
             this.PnlRadioCPFCNPJCadCliente.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxImageCliente)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.ImageCadCliente)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -731,11 +743,10 @@
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Label label12;
         private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.Label label14;
+        private System.Windows.Forms.Label lbTelefone;
         private System.Windows.Forms.Label label15;
         private System.Windows.Forms.Label label16;
         private System.Windows.Forms.Label label17;
-        private System.Windows.Forms.TextBox TxtBoxCodigoCadCliente;
         private System.Windows.Forms.TextBox TxtBoxNomeCadCliente;
         private System.Windows.Forms.TextBox TxtBoxEnderecoCadCliente;
         private System.Windows.Forms.TextBox TxtBoxNumeroCadCliente;
@@ -749,7 +760,6 @@
         private System.Windows.Forms.RadioButton RdBtnGeneroOutrosCadCliente;
         private System.Windows.Forms.CheckBox chkBoxSituacaoCadastralCadCliente;
         private System.Windows.Forms.MaskedTextBox TxtBoxRGCadCliente;
-        private System.Windows.Forms.MaskedTextBox TxtBoxCEPCadCliente;
         private System.Windows.Forms.MaskedTextBox TxtBoxCPFCNPJCadCliente;
         private System.Windows.Forms.MaskedTextBox TxtBoxTelefone1CadCliente;
         private System.Windows.Forms.RadioButton RdBtnCPFCadCliente;
@@ -759,13 +769,15 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.ComboBox CmbBoxUFCadCliente;
         private System.Windows.Forms.ComboBox CmbBoxEstadoCivilCadCliente;
-        private System.Windows.Forms.PictureBox pictureBoxImageCliente;
-        private System.Windows.Forms.Button BtnAdicionarImagemCadCliente;
+        private System.Windows.Forms.PictureBox ImageCadCliente;
+        private System.Windows.Forms.Button BtnAddmagemCadCliente;
         private System.Windows.Forms.Button BtnRemoverImagemCadCliente;
         private System.Windows.Forms.Button BtnFecharCadCliente;
         private System.Windows.Forms.Button BtnNovoCadCliente;
         private System.Windows.Forms.Button BtnSalvarCadCliente;
-        private System.Windows.Forms.DateTimePicker DtTimePckDataNascimentoCadCliente;
+        private System.Windows.Forms.DateTimePicker DtTimePckDataNascFundCadCliente;
+        public System.Windows.Forms.TextBox TxtBoxCodigoCadCliente;
+        private System.Windows.Forms.MaskedTextBox TxtBoxCEPCadCliente;
     }
 }
 
